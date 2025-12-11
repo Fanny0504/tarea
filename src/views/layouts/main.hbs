@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mi aplicación CRUD</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.0.1/tailwind.min.css">
+</head>
+<body class="bg-gray-200 min-h-screen">
+  <nav class="flex py-5 bg-blue-500 text-white px-8">
+    <div class="w-1/2">
+      <p class="text-2xl font-bold">Mi aplicación CRUD</p>
+    </div>
+    <ul class="w-1/2 flex justify-end items-center">
+      <li class="px-3"><a href="/tasks" class="font-semibold hover:underline">Mis tareas</a></li>
+      <li class="px-3"><a href="/tasks/create" class="font-semibold border-2 border-white px-3 py-1 rounded-md">Agregar tareas</a></li>
+    </ul>
+  </nav>
+
+  <main class="p-8">
+    {{{body}}}
+  </main>
+</body>
+</html>
